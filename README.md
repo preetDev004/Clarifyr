@@ -1,6 +1,6 @@
 # Clarifyr
 
-[Demo_Video](https://www.youtube.com/watch?v=8IuvCANgKfo)
+Watch demo [here](https://www.youtube.com/watch?v=8IuvCANgKfo)
 
 ## Developers
 
