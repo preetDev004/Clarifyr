@@ -1,4 +1,4 @@
-# Clarifyr
+# Clarifyr - RAG based customer support chatbot
 
 Watch Demo Video [Here](https://www.youtube.com/watch?v=8IuvCANgKfo)
 
