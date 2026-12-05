@@ -1,5 +1,5 @@
 
-# Team Working Agreement - Group 16
+# Team Working Agreement
 
 Last Updated: January 17, 2025
 
